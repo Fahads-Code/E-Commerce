@@ -584,11 +584,11 @@
     const effectiveType = (connection && connection.effectiveType) || '';
     const slowConnection = /(^|-)2g$/.test(effectiveType) || effectiveType === '3g';
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const smallScreen = window.matchMedia('(max-width: 900px)').matches;
     const src = heroVideo.getAttribute('data-src');
 
-    // Keep the fast-loading poster image on phones, slow links and reduced motion.
-    if (!src || saveData || slowConnection || reduceMotion || smallScreen) return;
+    // Video runs on all screen sizes; only skip it for data-saver, very slow
+    // connections and reduced-motion preferences.
+    if (!src || saveData || slowConnection || reduceMotion) return;
 
     let loaded = false;
     let visible = true;

@@ -1,0 +1,25 @@
+﻿<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>frame</title></head>
+<body>
+<video id="v" src="assets/hero.mp4" muted="" playsinline="" preload="auto"></video>
+<canvas id="c" width="240" height="426"></canvas>
+<script>
+  const v = document.getElementById('v');
+  const c = document.getElementById('c');
+  const grab = () => {
+    if (!v.videoWidth) return;
+    c.width = v.videoWidth;
+    c.height = v.videoHeight;
+    c.getContext('2d').drawImage(v, 0, 0, c.width, c.height);
+    document.documentElement.setAttribute('data-frame', c.toDataURL('image/jpeg', 0.82));
+    document.documentElement.setAttribute('data-meta', v.videoWidth + 'x' + v.videoHeight + '@' + v.currentTime.toFixed(2) + 's/' + v.duration.toFixed(2) + 's');
+  };
+  v.addEventListener('loadeddata', () => { v.currentTime = 2.0; });
+  v.addEventListener('seeked', grab);
+  setTimeout(() => {
+    if (!document.documentElement.getAttribute('data-frame') && v.readyState >= 2) grab();
+  }, 4000);
+</script>
+
+
+</body></html>
