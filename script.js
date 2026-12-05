@@ -610,7 +610,12 @@
       play();
     };
 
+    heroVideo.addEventListener('playing', () => {
+      heroVideo.classList.add('is-ready');
+    }, { once: true });
+
     heroVideo.addEventListener('error', () => {
+      heroVideo.classList.remove('is-ready');
       heroVideo.removeAttribute('src');
     }, { once: true });
 
