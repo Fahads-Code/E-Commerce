@@ -571,114 +571,96 @@
   });
 
   // ---------------------------
-  // Hero video rotation (clothing videos)
+  // Hero video (lazy, data-friendly)
   // ---------------------------
+  const hero = $('#hero');
   const heroVideo = $('#hero-video');
-  const heroFallback = $('.hero-image-fallback');
 
-  const heroVideoSources = [
-    'https://www.pexels.com/download/video/19791641/', // Eastern dresses (Pakistani clothing ad style)
-    'https://www.pexels.com/download/video/19791645/', // Eastern dresses 4K
-    'https://www.pexels.com/download/video/19791644/'  // Eastern dresses 4K
-  ];
-
-  function initHeroVideoRotation() {
+  function initHeroVideo() {
     if (!heroVideo) return;
 
-    let currentIndex = 0;
-    let timer = null;
-    let isSwitching = false;
+    const connection = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+    const saveData = !!(connection && connection.saveData);
+    const effectiveType = (connection && connection.effectiveType) || '';
+    const slowConnection = /(^|-)2g$/.test(effectiveType) || effectiveType === '3g';
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const smallScreen = window.matchMedia('(max-width: 900px)').matches;
+    const src = heroVideo.getAttribute('data-src');
 
-    const showFallback = () => {
-      heroVideo.style.display = 'none';
-      if (heroFallback) heroFallback.style.display = 'block';
-    };
+    // Keep the fast-loading poster image on phones, slow links and reduced motion.
+    if (!src || saveData || slowConnection || reduceMotion || smallScreen) return;
 
-    const clearTimer = () => {
-      if (timer) {
-        clearTimeout(timer);
-        timer = null;
-      }
-    };
+    let loaded = false;
+    let visible = true;
+    let pendingLoad = false;
 
-    const scheduleNext = () => {
-      clearTimer();
-      timer = setTimeout(() => {
-        goToNext();
-      }, 8000);
-    };
-
-    const playCurrent = () => {
+    const play = () => {
+      if (!loaded || document.hidden) return;
       heroVideo.muted = true;
       heroVideo.playsInline = true;
       const p = heroVideo.play();
-      if (p && typeof p.catch === 'function') {
-        p.catch(() => {
-          // Autoplay might be blocked; keep trying on next switch.
-        });
-      }
+      if (p && typeof p.catch === 'function') p.catch(() => {});
     };
 
-    const setAndPlay = (index) => {
-      if (!heroVideoSources.length) {
-        showFallback();
-        return;
-      }
-      currentIndex = index % heroVideoSources.length;
-      const src = heroVideoSources[currentIndex];
-      isSwitching = true;
-
-      // preload next source, swap when ready (no image flash)
+    const loadVideo = () => {
+      if (loaded) return;
+      loaded = true;
       heroVideo.src = src;
       heroVideo.load();
-
-      const onCanPlay = () => {
-        heroVideo.removeEventListener('canplay', onCanPlay);
-        playCurrent();
-        isSwitching = false;
-        scheduleNext();
-      };
-
-      const onError = () => {
-        heroVideo.removeEventListener('error', onError);
-        heroVideo.removeEventListener('canplay', onCanPlay);
-        // remove bad source and try next
-        const badIndex = heroVideoSources.indexOf(src);
-        if (badIndex > -1) heroVideoSources.splice(badIndex, 1);
-        isSwitching = false;
-        if (!heroVideoSources.length) {
-          showFallback();
-          return;
-        }
-        if (currentIndex >= heroVideoSources.length) currentIndex = 0;
-        setAndPlay(currentIndex);
-      };
-
-      heroVideo.addEventListener('canplay', onCanPlay, { once: true });
-      heroVideo.addEventListener('error', onError, { once: true });
+      play();
     };
 
-    const goToNext = () => {
-      if (isSwitching || !heroVideoSources.length) return;
-      const next = (currentIndex + 1) % heroVideoSources.length;
-      setAndPlay(next);
-    };
+    heroVideo.addEventListener('playing', () => {
+      heroVideo.classList.add('is-ready');
+    }, { once: true });
 
-    // Make sure first video plays
-    heroVideo.muted = true;
-    heroVideo.playsInline = true;
-    heroVideo.loop = false; // we handle rotation manually
-    heroVideo.addEventListener('ended', () => {
-      // If a video ends before timer, move to next
-      if (!isSwitching) goToNext();
+    heroVideo.addEventListener('error', () => {
+      heroVideo.classList.remove('is-ready');
+      heroVideo.removeAttribute('src');
+    }, { once: true });
+
+    // Pause when the hero is off-screen or the tab is hidden (saves CPU/battery).
+    if ('IntersectionObserver' in window && hero) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          visible = entry.isIntersecting;
+          if (visible) {
+            if (pendingLoad) {
+              pendingLoad = false;
+              loadVideo();
+            } else if (loaded) {
+              play();
+            }
+          } else if (loaded) {
+            heroVideo.pause();
+          }
+        });
+      }, { threshold: 0.15 });
+      observer.observe(hero);
+    }
+
+    document.addEventListener('visibilitychange', () => {
+      if (!loaded) return;
+      if (document.hidden) heroVideo.pause();
+      else if (visible) play();
     });
 
-    // Start playback for the initial source already in HTML
-    playCurrent();
-    scheduleNext();
+    const kickoff = () => {
+      if (visible) loadVideo();
+      else pendingLoad = true;
+    };
+
+    // Give the page a moment to finish critical work before fetching the video.
+    const deferKickoff = () => {
+      if ('requestIdleCallback' in window) requestIdleCallback(kickoff, { timeout: 2500 });
+      else setTimeout(kickoff, 1200);
+    };
+
+    if (document.readyState === 'complete') deferKickoff();
+    else window.addEventListener('load', deferKickoff, { once: true });
   }
 
-  initHeroVideoRotation();
+  initHeroVideo();
 
   // ---------------------------
   // Init

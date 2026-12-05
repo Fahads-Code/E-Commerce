@@ -596,29 +596,13 @@ ul {
   object-position: center 40%;
   filter: saturate(0.95) brightness(0.84) contrast(1.02);
   z-index: 1;
-  opacity: 1;
+  opacity: 0;
+  background-color: transparent;
   transition: opacity 0.8s ease;
 }
 
-.hero-video.hero-video-b {
-  z-index: 1;
-  opacity: 0;
-}
-
-.hero-video.is-active {
+.hero-video.is-ready {
   opacity: 1;
-  z-index: 2;
-}
-
-.hero-video.is-fading {
-  opacity: 0.2;
-}
-
-.hero-image-fallback {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  display: none;
 }
 
 .hero-overlay {

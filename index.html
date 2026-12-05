@@ -4,10 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="RIVAYAT — Premium Pakistani clothing brand. Shop lawn, festive and formal eastern wear with Cash on Delivery and nationwide delivery across Pakistan.">
-  <title>RIVAYAT — Premium Pakistani Clothing Brand</title>
+  <title>RIVAYAT - Premium Pakistani Clothing Brand</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="dns-prefetch" href="//images.unsplash.com">
+  <link rel="preconnect" href="https://videos.pexels.com">
+  <link rel="dns-prefetch" href="//videos.pexels.com">
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1445205170230-053b83016050?w=1600&amp;q=70&amp;auto=format&amp;fit=crop" fetchpriority="high">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -89,10 +94,8 @@
   <!-- Hero Section -->
   <section class="hero" id="hero">
     <div class="hero-media">
-      <video class="hero-video is-active" id="hero-video" autoplay muted playsinline preload="auto">
-        <source src="https://www.pexels.com/download/video/19791641/" type="video/mp4">
-      </video>
-      <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=1800&q=80&auto=format&fit=crop" alt="Clothing store backdrop" class="hero-image hero-image-fallback" fetchpriority="high" decoding="async">
+      <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=1600&q=70&auto=format&fit=crop" alt="Clothing store backdrop" class="hero-image" fetchpriority="high" decoding="async">
+      <video class="hero-video" id="hero-video" autoplay muted playsinline loop preload="none" aria-hidden="true" data-src="https://videos.pexels.com/video-files/19791641/19791641-sd_540_960_30fps.mp4"></video>
       <div class="hero-overlay"></div>
     </div>
     <div class="hero-content">
@@ -179,7 +182,7 @@
         <!-- Product 1 -->
         <article class="product-card" data-category="women">
           <div class="product-media">
-            <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=800&q=80&auto=format&fit=crop" alt="Women embroidered shalwar kameez" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=600&q=75&auto=format&fit=crop" alt="Women embroidered shalwar kameez" loading="lazy" decoding="async">
             <div class="product-badges">
               <span class="badge">New</span>
             </div>
@@ -195,7 +198,7 @@
         <!-- Product 2 -->
         <article class="product-card" data-category="men">
           <div class="product-media">
-            <img src="https://images.unsplash.com/photo-1622122201714-77da0ca8e5d2?w=800&q=80&auto=format&fit=crop" alt="Men classic cotton shalwar kameez" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1622122201714-77da0ca8e5d2?w=600&q=75&auto=format&fit=crop" alt="Men classic cotton shalwar kameez" loading="lazy" decoding="async">
             <button class="quick-add" data-id="2" data-name="Classic Cotton Shalwar Kameez (Men)" data-price="7500" data-image="https://images.unsplash.com/photo-1622122201714-77da0ca8e5d2?w=200&q=70&auto=format&fit=crop">Add to Bag</button>
           </div>
           <div class="product-info">
@@ -208,7 +211,7 @@
         <!-- Product 3 -->
         <article class="product-card" data-category="women">
           <div class="product-media">
-            <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=800&q=80&auto=format&fit=crop" alt="Women chiffon shalwar kameez" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=600&q=75&auto=format&fit=crop" alt="Women chiffon shalwar kameez" loading="lazy" decoding="async">
             <div class="product-badges">
               <span class="badge badge-muted">Bestseller</span>
             </div>
@@ -224,7 +227,7 @@
         <!-- Product 4 -->
         <article class="product-card" data-category="men">
           <div class="product-media">
-            <img src="https://images.unsplash.com/photo-1597983073493-88cd35cf93b0?w=800&q=80&auto=format&fit=crop" alt="Men wash and wear shalwar kameez" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1597983073493-88cd35cf93b0?w=600&q=75&auto=format&fit=crop" alt="Men wash and wear shalwar kameez" loading="lazy" decoding="async">
             <button class="quick-add" data-id="4" data-name="Wash & Wear Shalwar Kameez (Men)" data-price="8900" data-image="https://images.unsplash.com/photo-1597983073493-88cd35cf93b0?w=200&q=70&auto=format&fit=crop">Add to Bag</button>
           </div>
           <div class="product-info">
@@ -237,7 +240,7 @@
         <!-- Product 5 -->
         <article class="product-card" data-category="women">
           <div class="product-media">
-            <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=800&q=80&auto=format&fit=crop&crop=top" alt="Women formal shalwar kameez" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=600&q=75&auto=format&fit=crop&crop=top" alt="Women formal shalwar kameez" loading="lazy" decoding="async">
             <button class="quick-add" data-id="5" data-name="Formal Shalwar Kameez (Women)" data-price="16500" data-image="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=200&q=70&auto=format&fit=crop">Add to Bag</button>
           </div>
           <div class="product-info">
@@ -250,7 +253,7 @@
         <!-- Product 6 -->
         <article class="product-card" data-category="men">
           <div class="product-media">
-            <img src="https://images.unsplash.com/photo-1622122201714-77da0ca8e5d2?w=800&q=80&auto=format&fit=crop&crop=top" alt="Men festive shalwar kameez" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1622122201714-77da0ca8e5d2?w=600&q=75&auto=format&fit=crop&crop=top" alt="Men festive shalwar kameez" loading="lazy" decoding="async">
             <div class="product-badges">
               <span class="badge">New</span>
             </div>
@@ -266,7 +269,7 @@
         <!-- Product 7 -->
         <article class="product-card" data-category="women">
           <div class="product-media">
-            <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=800&q=80&auto=format&fit=crop&crop=top" alt="Women lawn shalwar kameez" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=600&q=75&auto=format&fit=crop&crop=top" alt="Women lawn shalwar kameez" loading="lazy" decoding="async">
             <button class="quick-add" data-id="7" data-name="Printed Lawn Shalwar Kameez (Women)" data-price="5950" data-image="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=200&q=70&auto=format&fit=crop">Add to Bag</button>
           </div>
           <div class="product-info">
@@ -279,7 +282,7 @@
         <!-- Product 8 -->
         <article class="product-card" data-category="men">
           <div class="product-media">
-            <img src="https://images.unsplash.com/photo-1597983073493-88cd35cf93b0?w=800&q=80&auto=format&fit=crop&crop=top" alt="Men premium shalwar kameez" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1597983073493-88cd35cf93b0?w=600&q=75&auto=format&fit=crop&crop=top" alt="Men premium shalwar kameez" loading="lazy" decoding="async">
             <button class="quick-add" data-id="8" data-name="Premium Shalwar Kameez (Men)" data-price="10500" data-image="https://images.unsplash.com/photo-1597983073493-88cd35cf93b0?w=200&q=70&auto=format&fit=crop">Add to Bag</button>
           </div>
           <div class="product-info">
@@ -310,7 +313,7 @@
       <div class="collections-grid">
         <a class="collection-card" href="#new-arrivals" data-filter="women">
           <div class="collection-media">
-            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=900&q=80&auto=format&fit=crop" alt="Women's collection featuring elegant apparel" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=75&auto=format&fit=crop" alt="Women's collection featuring elegant apparel" loading="lazy" decoding="async">
           </div>
           <div class="collection-overlay"></div>
           <div class="collection-content">
@@ -322,7 +325,7 @@
 
         <a class="collection-card" href="#new-arrivals" data-filter="men">
           <div class="collection-media">
-            <img src="https://images.unsplash.com/photo-1622122201714-77da0ca8e5d2?w=900&q=80&auto=format&fit=crop" alt="Men's Pakistani shalwar kameez collection" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1622122201714-77da0ca8e5d2?w=800&q=75&auto=format&fit=crop" alt="Men's Pakistani shalwar kameez collection" loading="lazy" decoding="async">
           </div>
           <div class="collection-overlay"></div>
           <div class="collection-content">
@@ -334,7 +337,7 @@
 
         <a class="collection-card" href="#new-arrivals" data-filter="women">
           <div class="collection-media">
-            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=900&q=80&auto=format&fit=crop" alt="Festive Pakistani wear collection" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=800&q=75&auto=format&fit=crop" alt="Festive Pakistani wear collection" loading="lazy" decoding="async">
           </div>
           <div class="collection-overlay"></div>
           <div class="collection-content">
@@ -352,7 +355,7 @@
     <div class="container about-inner">
       <div class="about-media">
         <div class="about-image-wrap">
-          <img src="https://images.unsplash.com/photo-1558171813-4c088753af8f?w=1000&q=80&auto=format&fit=crop" alt="Carefully curated garments on display" loading="lazy" class="about-image">
+          <img src="https://images.unsplash.com/photo-1558171813-4c088753af8f?w=900&q=75&auto=format&fit=crop" alt="Carefully curated garments on display" loading="lazy" class="about-image">
         </div>
         <div class="about-badge">
           <span class="about-badge-top">Est.</span>
@@ -389,7 +392,7 @@
   <!-- Feature Banner -->
   <section class="feature-banner">
     <div class="feature-media">
-      <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=1800&q=80&auto=format&fit=crop" alt="A curated rack of premium clothing" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=1600&q=70&auto=format&fit=crop" alt="A curated rack of premium clothing" loading="lazy" decoding="async">
       <div class="feature-overlay"></div>
     </div>
     <div class="feature-content">
@@ -608,6 +611,7 @@
   <script src="script.js"></script>
 </body>
 </html>
+
 
 
 
