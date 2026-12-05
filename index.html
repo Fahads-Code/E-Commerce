@@ -1,0 +1,614 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RIVAYAT — Premium Pakistani clothing brand. Shop lawn, festive and formal eastern wear with Cash on Delivery and nationwide delivery across Pakistan.">
+  <title>RIVAYAT — Premium Pakistani Clothing Brand</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <p>Free delivery across Pakistan on orders over PKR 5,000 &nbsp;|&nbsp; Cash on Delivery Available</p>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="nav-container">
+      <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span>
+      </button>
+
+      <a href="#" class="brand-logo" aria-label="Rivayat home">
+        <span class="brand-wordmark">RIVAYAT</span>
+        <span class="brand-tagline">Pakistan</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <div class="mobile-nav-head">
+          <span class="mobile-nav-brand">
+            <span class="brand-wordmark">RIVAYAT</span>
+            <span class="brand-tagline">Pakistan</span>
+          </span>
+          <button class="mobile-nav-close" id="mobile-nav-close" aria-label="Close menu">&times;</button>
+        </div>
+
+        <ul class="nav-list">
+          <li><a href="#new-arrivals" class="nav-link">New Arrivals</a></li>
+          <li><a href="#collections" class="nav-link">Collections</a></li>
+          <li><a href="#about" class="nav-link">Our Story</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="mobile-nav-foot">
+          <a href="#new-arrivals" class="btn btn-primary btn-full mobile-nav-cta">Shop New Arrivals</a>
+          <div class="mobile-nav-contact">
+            <a href="mailto:hello@rivayat.pk">hello@rivayat.pk</a>
+            <a href="tel:+924200000000">+92 42 000 0000</a>
+            <span>Lahore, Pakistan</span>
+          </div>
+        </div>
+      </nav>
+
+      <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="search-toggle" aria-label="Search" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="20" y1="20" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+        <button class="icon-btn cart-trigger" id="cart-trigger" aria-label="Open shopping bag" aria-haspopup="dialog">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 8V6a6 6 0 1 1 12 0v2"></path>
+            <path d="M3 8h18l-1 13H4L3 8z"></path>
+          </svg>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="search-bar" id="search-bar" aria-hidden="true">
+      <div class="search-bar-inner">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="search-icon">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="20" y1="20" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="search-input" class="search-input" placeholder="Search for products..." aria-label="Search products">
+        <button class="search-close" id="search-close" aria-label="Close search">&times;</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-media">
+      <video class="hero-video is-active" id="hero-video" autoplay muted playsinline preload="auto">
+        <source src="https://www.pexels.com/download/video/19791641/" type="video/mp4">
+      </video>
+      <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=1800&q=80&auto=format&fit=crop" alt="Clothing store backdrop" class="hero-image hero-image-fallback" fetchpriority="high" decoding="async">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="eyebrow hero-eyebrow">
+        <span class="eyebrow-line"></span>
+        <span>Pakistan's Premium Fashion Brand</span>
+      </p>
+      <h1 class="hero-title">Elegance Made <br><em>for Pakistan</em></h1>
+      <p class="hero-description">Discover premium eastern wear for every occasion — from everyday lawn to festive and formal collections. Crafted with fine fabrics, made for the modern Pakistani wardrobe.</p>
+      <div class="hero-actions">
+        <a href="#new-arrivals" class="btn btn-primary">Shop New Arrivals</a>
+        <a href="#about" class="btn btn-ghost-light">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <span class="scroll-line"></span>
+    </div>
+  </section>
+
+  <!-- Trust Bar -->
+  <div class="trust-bar">
+    <div class="container trust-bar-inner">
+      <div class="trust-item">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 22s8-4 8-10V7l-8-4-8 4v5c0 6 8 10 8 10z"></path>
+          <path d="m9 12 2 2 4-4"></path>
+        </svg>
+        <div>
+          <p class="trust-title">Premium Quality</p>
+          <p class="trust-text">Fine fabrics &amp; neat stitching</p>
+        </div>
+      </div>
+      <div class="trust-item">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="1" y="3" width="15" height="13"></rect>
+          <path d="M16 8h4l3 5v3h-7V8z"></path>
+          <circle cx="5.5" cy="18.5" r="2.5"></circle>
+          <circle cx="18.5" cy="18.5" r="2.5"></circle>
+        </svg>
+        <div>
+          <p class="trust-title">Nationwide Delivery</p>
+          <p class="trust-text">All across Pakistan</p>
+        </div>
+      </div>
+      <div class="trust-item">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 1v22"></path>
+          <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+        </svg>
+        <div>
+          <p class="trust-title">Cash on Delivery</p>
+          <p class="trust-text">Pay when your order arrives</p>
+        </div>
+      </div>
+      <div class="trust-item">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        </svg>
+        <div>
+          <p class="trust-title">WhatsApp Support</p>
+          <p class="trust-text">Quick help for your orders</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Products / New Arrivals -->
+  <section class="section products-section" id="new-arrivals">
+    <div class="container">
+      <div class="section-header section-header-row">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span><span>Just arrived</span></p>
+          <h2 class="section-title">New <em>Arrivals</em></h2>
+        </div>
+        <div class="filter-tabs" role="tablist" aria-label="Filter products">
+          <button class="filter-tab active" role="tab" aria-selected="true" data-filter="all">All</button>
+          <button class="filter-tab" role="tab" aria-selected="false" data-filter="women">Women</button>
+          <button class="filter-tab" role="tab" aria-selected="false" data-filter="men">Men</button>
+        </div>
+      </div>
+
+      <div class="products-grid" id="products-grid">
+        <!-- Product 1 -->
+        <article class="product-card" data-category="women">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=800&q=80&auto=format&fit=crop" alt="Women embroidered shalwar kameez" loading="lazy">
+            <div class="product-badges">
+              <span class="badge">New</span>
+            </div>
+            <button class="quick-add" data-id="1" data-name="Embroidered Shalwar Kameez (Women)" data-price="7950" data-image="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=200&q=70&auto=format&fit=crop">Add to Bag</button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Women</p>
+            <h3 class="product-name">Embroidered Shalwar Kameez</h3>
+            <p class="product-price">PKR 7,950</p>
+          </div>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="product-card" data-category="men">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1622122201714-77da0ca8e5d2?w=800&q=80&auto=format&fit=crop" alt="Men classic cotton shalwar kameez" loading="lazy">
+            <button class="quick-add" data-id="2" data-name="Classic Cotton Shalwar Kameez (Men)" data-price="7500" data-image="https://images.unsplash.com/photo-1622122201714-77da0ca8e5d2?w=200&q=70&auto=format&fit=crop">Add to Bag</button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Men</p>
+            <h3 class="product-name">Classic Cotton Shalwar Kameez</h3>
+            <p class="product-price">PKR 7,500</p>
+          </div>
+        </article>
+
+        <!-- Product 3 -->
+        <article class="product-card" data-category="women">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=800&q=80&auto=format&fit=crop" alt="Women chiffon shalwar kameez" loading="lazy">
+            <div class="product-badges">
+              <span class="badge badge-muted">Bestseller</span>
+            </div>
+            <button class="quick-add" data-id="3" data-name="Chiffon Shalwar Kameez (Women)" data-price="12900" data-image="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=200&q=70&auto=format&fit=crop">Add to Bag</button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Women</p>
+            <h3 class="product-name">Chiffon Shalwar Kameez</h3>
+            <p class="product-price">PKR 12,900</p>
+          </div>
+        </article>
+
+        <!-- Product 4 -->
+        <article class="product-card" data-category="men">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1597983073493-88cd35cf93b0?w=800&q=80&auto=format&fit=crop" alt="Men wash and wear shalwar kameez" loading="lazy">
+            <button class="quick-add" data-id="4" data-name="Wash & Wear Shalwar Kameez (Men)" data-price="8900" data-image="https://images.unsplash.com/photo-1597983073493-88cd35cf93b0?w=200&q=70&auto=format&fit=crop">Add to Bag</button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Men</p>
+            <h3 class="product-name">Wash &amp; Wear Shalwar Kameez</h3>
+            <p class="product-price">PKR 8,900</p>
+          </div>
+        </article>
+
+        <!-- Product 5 -->
+        <article class="product-card" data-category="women">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=800&q=80&auto=format&fit=crop&crop=top" alt="Women formal shalwar kameez" loading="lazy">
+            <button class="quick-add" data-id="5" data-name="Formal Shalwar Kameez (Women)" data-price="16500" data-image="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=200&q=70&auto=format&fit=crop">Add to Bag</button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Women</p>
+            <h3 class="product-name">Formal Shalwar Kameez</h3>
+            <p class="product-price">PKR 16,500</p>
+          </div>
+        </article>
+
+        <!-- Product 6 -->
+        <article class="product-card" data-category="men">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1622122201714-77da0ca8e5d2?w=800&q=80&auto=format&fit=crop&crop=top" alt="Men festive shalwar kameez" loading="lazy">
+            <div class="product-badges">
+              <span class="badge">New</span>
+            </div>
+            <button class="quick-add" data-id="6" data-name="Festive Shalwar Kameez (Men)" data-price="11500" data-image="https://images.unsplash.com/photo-1622122201714-77da0ca8e5d2?w=200&q=70&auto=format&fit=crop">Add to Bag</button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Men</p>
+            <h3 class="product-name">Festive Shalwar Kameez</h3>
+            <p class="product-price">PKR 11,500</p>
+          </div>
+        </article>
+
+        <!-- Product 7 -->
+        <article class="product-card" data-category="women">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=800&q=80&auto=format&fit=crop&crop=top" alt="Women lawn shalwar kameez" loading="lazy">
+            <button class="quick-add" data-id="7" data-name="Printed Lawn Shalwar Kameez (Women)" data-price="5950" data-image="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=200&q=70&auto=format&fit=crop">Add to Bag</button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Women</p>
+            <h3 class="product-name">Printed Lawn Shalwar Kameez</h3>
+            <p class="product-price">PKR 5,950</p>
+          </div>
+        </article>
+
+        <!-- Product 8 -->
+        <article class="product-card" data-category="men">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1597983073493-88cd35cf93b0?w=800&q=80&auto=format&fit=crop&crop=top" alt="Men premium shalwar kameez" loading="lazy">
+            <button class="quick-add" data-id="8" data-name="Premium Shalwar Kameez (Men)" data-price="10500" data-image="https://images.unsplash.com/photo-1597983073493-88cd35cf93b0?w=200&q=70&auto=format&fit=crop">Add to Bag</button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Men</p>
+            <h3 class="product-name">Premium Shalwar Kameez</h3>
+            <p class="product-price">PKR 10,500</p>
+          </div>
+        </article>
+      </div></div>
+
+      <div class="section-cta">
+        <a href="#" class="btn btn-outline" id="view-all-btn">View All Products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collections -->
+  <section class="section collections" id="collections">
+    <div class="container">
+      <div class="section-header section-header-row">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span><span>Curated for you</span></p>
+          <h2 class="section-title">Shop by <em>Collection</em></h2>
+        </div>
+        <p class="section-lead">Designed for Pakistani wardrobes — from everyday wear to festive and wedding occasions.</p>
+      </div>
+
+      <div class="collections-grid">
+        <a class="collection-card" href="#new-arrivals" data-filter="women">
+          <div class="collection-media">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=900&q=80&auto=format&fit=crop" alt="Women's collection featuring elegant apparel" loading="lazy">
+          </div>
+          <div class="collection-overlay"></div>
+          <div class="collection-content">
+            <p class="collection-label">Collection</p>
+            <h3 class="collection-title">Women</h3>
+            <span class="collection-link">Explore <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+          </div>
+        </a>
+
+        <a class="collection-card" href="#new-arrivals" data-filter="men">
+          <div class="collection-media">
+            <img src="https://images.unsplash.com/photo-1622122201714-77da0ca8e5d2?w=900&q=80&auto=format&fit=crop" alt="Men's Pakistani shalwar kameez collection" loading="lazy">
+          </div>
+          <div class="collection-overlay"></div>
+          <div class="collection-content">
+            <p class="collection-label">Collection</p>
+            <h3 class="collection-title">Men</h3>
+            <span class="collection-link">Explore <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+          </div>
+        </a>
+
+        <a class="collection-card" href="#new-arrivals" data-filter="women">
+          <div class="collection-media">
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=900&q=80&auto=format&fit=crop" alt="Festive Pakistani wear collection" loading="lazy">
+          </div>
+          <div class="collection-overlay"></div>
+          <div class="collection-content">
+            <p class="collection-label">Collection</p>
+            <h3 class="collection-title">Festive Wear</h3>
+            <span class="collection-link">Explore <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand Story / About -->
+  <section class="section about" id="about">
+    <div class="container about-inner">
+      <div class="about-media">
+        <div class="about-image-wrap">
+          <img src="https://images.unsplash.com/photo-1558171813-4c088753af8f?w=1000&q=80&auto=format&fit=crop" alt="Carefully curated garments on display" loading="lazy" class="about-image">
+        </div>
+        <div class="about-badge">
+          <span class="about-badge-top">Est.</span>
+          <span class="about-badge-year">2026</span>
+          <span class="about-badge-bottom">Lahore, PK</span>
+        </div>
+      </div>
+      <div class="about-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span><span>Our Story</span></p>
+        <h2 class="section-title">Rooted in heritage, <br><em>designed for today.</em></h2>
+                <p class="about-text">RIVAYAT was born from a love for Pakistan's rich textile heritage and a belief that tradition deserves a place in the modern wardrobe. From soft lawn to festive formals, every piece is designed with premium fabrics and fine detailing for Pakistani style and comfort.</p>
+        <p class="about-text">From the first sketch to the final stitch, we focus on quality so you can wear something that feels beautiful, confident, and truly yours.</p>
+        <div class="about-signature">
+          <div class="signature-marks">
+            <div class="signature-mark">
+              <span class="signature-number">01</span>
+              <span class="signature-label">Premium Fabrics</span>
+            </div>
+            <div class="signature-mark">
+              <span class="signature-number">02</span>
+              <span class="signature-label">Thoughtful Design</span>
+            </div>
+            <div class="signature-mark">
+              <span class="signature-number">03</span>
+              <span class="signature-label">Made in Pakistan</span>
+            </div>
+          </div>
+        </div>
+        <a href="#new-arrivals" class="link-arrow">Discover the collection <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature Banner -->
+  <section class="feature-banner">
+    <div class="feature-media">
+      <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=1800&q=80&auto=format&fit=crop" alt="A curated rack of premium clothing" loading="lazy">
+      <div class="feature-overlay"></div>
+    </div>
+    <div class="feature-content">
+      <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span><span>The Signature Collection</span></p>
+      <h2 class="feature-title">Elegance in <em>every thread.</em></h2>
+      <p class="feature-text">Discover pieces that move with you â€” effortless, refined, and unmistakably yours.</p>
+      <a href="#new-arrivals" class="btn btn-primary btn-light">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section testimonials">
+    <div class="container">
+      <div class="section-header section-header-center">
+        <p class="eyebrow eyebrow-center"><span class="eyebrow-line"></span><span>Loved by our customers</span><span class="eyebrow-line"></span></p>
+        <h2 class="section-title">Words that <em>inspire us</em></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="testimonial-quote">"The quality is exceptional. The fabric feels luxurious and the stitching is flawless. I received so many compliments at the event."</p>
+          <div class="testimonial-author">
+            <span class="author-name">Ayesha K.</span>
+            <span class="author-location">Lahore</span>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="testimonial-quote">"Finally a brand that understands understated elegance. The packaging, the fit, the fabric â€” everything feels premium. Highly recommended."</p>
+          <div class="testimonial-author">
+            <span class="author-name">Sana R.</span>
+            <span class="author-location">Karachi</span>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="testimonial-quote">"Bought a kurta set for my husband and he loved it. The fit was perfect and delivery was quick. Will definitely shop again."</p>
+          <div class="testimonial-author">
+            <span class="author-name">Mariam T.</span>
+            <span class="author-location">Islamabad</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="section newsletter" id="contact">
+    <div class="container newsletter-inner">
+      <div class="newsletter-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span><span>Join the world of Rivayat</span></p>
+        <h2 class="section-title">Be the first to know.</h2>
+        <p class="newsletter-text">Subscribe to receive updates on new arrivals, exclusive offers, and stories from our atelier. No noise, just the good things.</p>
+      </div>
+      <div class="newsletter-form-wrap">
+        <form class="newsletter-form" id="newsletter-form" novalidate>
+          <label for="newsletter-email" class="sr-only">Email address</label>
+          <input type="email" id="newsletter-email" class="newsletter-input" placeholder="Enter your email address" autocomplete="email">
+          <button type="submit" class="btn btn-primary newsletter-btn">Subscribe</button>
+        </form>
+        <p class="newsletter-note" id="newsletter-note">By subscribing, you agree to receive our marketing emails. You can unsubscribe at any time.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="footer-logo">
+            <span class="brand-wordmark">RIVAYAT</span>
+            <span class="brand-tagline">Pakistan</span>
+          </a>
+          <p class="footer-about">Timeless eastern elegance, crafted with care. Premium Pakistani fashion for the modern wardrobe.</p>
+          <div class="footer-socials">
+            <a href="https://www.instagram.com" class="social-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+            <a href="https://www.facebook.com" class="social-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+            <a href="https://wa.me/920000000000" class="social-link" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Shop</h4>
+          <ul class="footer-links">
+            <li><a href="#new-arrivals">New Arrivals</a></li>
+            <li><a href="#collections" data-filter-link="women">Women</a></li>
+            <li><a href="#collections" data-filter-link="men">Men</a></li>
+            <li><a href="#new-arrivals" data-filter-link="all">All Products</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-links">
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+            <li><a href="#" class="footer-placeholder-link" data-page="Shipping & Delivery">Shipping &amp; Delivery</a></li>
+            <li><a href="#" class="footer-placeholder-link" data-page="Returns & Exchange">Returns &amp; Exchange</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Get in Touch</h4>
+          <ul class="footer-contact">
+            <li>
+              <span class="contact-label">Address</span>
+              <span class="contact-value">Lahore, Pakistan</span>
+            </li>
+            <li>
+              <span class="contact-label">Email</span>
+              <a href="mailto:hello@rivayat.pk" class="contact-value contact-link">hello@rivayat.pk</a>
+            </li>
+            <li>
+              <span class="contact-label">Phone</span>
+              <a href="tel:+924200000000" class="contact-value contact-link">+92 42 000 0000</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 RIVAYAT. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#" class="footer-placeholder-link" data-page="Privacy Policy">Privacy Policy</a>
+          <a href="#" class="footer-placeholder-link" data-page="Terms of Service">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="cart-overlay" id="cart-overlay" aria-hidden="true">
+    <div class="cart-drawer" role="dialog" aria-modal="true" aria-label="Shopping bag">
+      <div class="cart-header">
+        <h2 class="cart-title">Your Bag</h2>
+        <button class="cart-close" id="cart-close" aria-label="Close bag">&times;</button>
+      </div>
+      <div class="cart-body" id="cart-body">
+        <div class="cart-empty" id="cart-empty">
+          <div class="cart-empty-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 8V6a6 6 0 1 1 12 0v2"></path>
+              <path d="M3 8h18l-1 13H4L3 8z"></path>
+            </svg>
+          </div>
+          <p class="cart-empty-title">Your bag is empty</p>
+          <p class="cart-empty-text">Discover something beautiful for your wardrobe.</p>
+          <a href="#new-arrivals" class="btn btn-primary" id="cart-start-shopping">Start Shopping</a>
+        </div>
+        <div class="cart-items" id="cart-items"></div>
+      </div>
+      <div class="cart-footer" id="cart-footer">
+        <div class="cart-shipping-note" id="cart-shipping-note">
+          <span id="shipping-note-text">Complimentary delivery on orders over PKR 5,000</span>
+          <div class="shipping-bar"><div class="shipping-bar-fill" id="shipping-bar-fill"></div></div>
+        </div>
+        <div class="cart-totals">
+          <div class="cart-total-row">
+            <span>Subtotal</span>
+            <span id="cart-subtotal">PKR 0</span>
+          </div>
+          <p class="cart-total-note">Shipping &amp; taxes calculated at checkout.</p>
+        </div>
+        <button class="btn btn-primary btn-full" id="checkout-btn">Proceed to Checkout</button>
+        <p class="cart-secure-note">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" style="vertical-align:-2px;"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+          Secure checkout
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Generic Modal (for placeholder links / checkout demo) -->
+  <div class="modal-overlay" id="modal-overlay" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Close">&times;</button>
+      <p class="eyebrow"><span class="eyebrow-line"></span><span>Rivayat</span></p>
+      <h2 class="modal-title" id="modal-title">Coming Soon</h2>
+      <p class="modal-message" id="modal-message">This page is being prepared. Please check back soon.</p>
+      <button class="btn btn-primary" id="modal-ok">Continue Shopping</button>
+    </div>
+  </div>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="m18 15-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
